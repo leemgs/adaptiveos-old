@@ -3,6 +3,8 @@
 </p>
 
 # AdaptiveOS — Prototype
+
+> 📊 **Docs & visual dashboard:** [docs/README.md](docs/README.md) — 5-stage architecture, semantic KB and repository dashboard charts generated from this repository's own files.
 This repository provides a runnable prototype of **AdaptiveOS**, mapping to the paper’s architecture: Telemetry → Semantic KB → LLM Reasoning → Safety Runtime → Interfaces (CLI/REST).  
 It defaults to **simulation mode** (no root) and includes **optional eBPF stubs** for ctx-switch sampling (root + bcc). The rule-based recommendations, confidence value, and random canary/rollback decisions are prototype outputs, not validated kernel changes. No sysctl writes or real LLM calls are made.
 
